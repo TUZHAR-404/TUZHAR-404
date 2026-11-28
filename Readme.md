@@ -192,10 +192,6 @@ timeline
 
 </div>
 
-### 🔥 Contribution graph
-
-<img src="https://ghchart.rshah.org/00f5d4/TUZHAR-404" width="100%" alt="contribution chart" />
-
 ### 🧩 LeetCode
 
 <div align="center">
