@@ -184,13 +184,17 @@ timeline
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=TUZHAR-404&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="trophies" />
+<img src="https://img.shields.io/badge/🥉_HackWithUP-3rd_Place-CD7F32?style=for-the-badge" alt="HackWithUP" />
+<img src="https://img.shields.io/badge/SIH-2×_Round_1_Cleared-00f5d4?style=for-the-badge&labelColor=0a1626" alt="SIH" />
+<img src="https://img.shields.io/badge/NASA_Space_Apps-Team_Lead-0B3D91?style=for-the-badge" alt="NASA Space Apps" />
+<img src="https://img.shields.io/badge/GDG_Agra-Technical_Executive-4285F4?style=for-the-badge&logo=googledevelopers&logoColor=white" alt="GDG Agra" />
+<img src="https://img.shields.io/badge/IBM_PBEL-AI_Intern-052FAD?style=for-the-badge" alt="IBM PBEL" />
 
 </div>
 
 ### 🔥 Contribution graph
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=TUZHAR-404&theme=tokyonight&hide_border=true&area=true&bg_color=0d1117&color=00f5d4&line=00f5d4&point=ffffff" width="100%" alt="activity graph" />
+<img src="https://ghchart.rshah.org/00f5d4/TUZHAR-404" width="100%" alt="contribution chart" />
 
 ### 🧩 LeetCode
 
