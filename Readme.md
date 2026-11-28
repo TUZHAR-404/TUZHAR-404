@@ -1,6 +1,6 @@
 <!-- Save this as README.md in a PUBLIC repo named exactly: TUZHAR-404/TUZHAR-404 -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Tushar%20Baghel&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%2FML%20Engineer%20%7C%20Building%20models%20that%20ship&descAlignY=58&descSize=18" width="100%" alt="header" />
+<img src="https://raw.githubusercontent.com/TUZHAR-404/TUZHAR-404/main/assets/header.svg" width="100%" alt="Tushar Baghel, AI/ML Engineer" />
 
 <div align="center">
 
